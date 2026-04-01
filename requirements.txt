@@ -1,0 +1,7 @@
+streamlit
+langchain-openai
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain
+tiktoken
